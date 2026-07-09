@@ -145,7 +145,7 @@ const sendWithdrawalEmail = async ({ to, address, amount, method, timestamp, fro
         <head>
           <style>
             body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; }
-            .header { background-color: #18e09b; color: white; padding: 20px; text-align: center; border-radius: 5px 5px 0 0; }
+            .header { background-color: #e09018; color: white; padding: 20px; text-align: center; border-radius: 5px 5px 0 0; }
             .content { background-color: #ffffff; padding: 20px; border: 1px solid #e0e0e0; border-radius: 0 0 5px 5px; }
             .details { background-color: #f8f9fa; padding: 15px; margin: 15px 0; border-radius: 5px; }
             .footer { margin-top: 20px; text-align: center; color: #666; font-size: 14px; }
